@@ -1,0 +1,58 @@
+body{
+    background-color: aquamarine; 
+}
+p{
+    background-color: yellow;
+    font-size: 30px;
+    color: blue;
+}
+span{
+    border: 2px dashed rgb(0, 128, 85);
+}
+ul{
+    background-color: beige;
+}
+ul li{
+    display: inline-block;
+    width: 75px;
+    height: 30px;
+    font-size: 20px;
+    border: 2px dashed darkolivegreen;
+}
+ul li:hover{
+    background-color: darkcyan;
+    border: 2px double darkgreen;
+}
+#first{
+    background-color: aqua;
+    width: 300px;
+    height: 300px;
+    font-size: 35px;
+    margin-bottom: 50px;
+    border-width: 20px;
+    border-style: dashed ridge dotted double;
+    border-color: blue yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#second{
+    background-color: greenyellow;
+    width: 400px;
+    height: 400px;
+    padding: 30px;
+}
+#third, #fourth{
+    width: 600px;
+    height: 200px;
+    background-color: olivedrab;
+    font-size: 35px;
+    border-width: 15px;
+    border-style:groove;
+    border-color: blue yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    padding: 20px;      
+}
